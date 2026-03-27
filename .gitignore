@@ -1,0 +1,11 @@
+.env
+*.log
+bot.log
+cloudflared.log
+cloudflared-error.log
+cloudflared-windows-amd64.exe
+uploads/
+node_modules/
+links.txt
+public-links.txt
+Thumbs.db
