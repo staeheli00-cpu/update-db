@@ -4,6 +4,13 @@
       "name": "Shane",
       "discordUserId": "845748393351708682",
       "manageKey": "shane-2f9k8m",
+      "joinSounds": [
+        {
+          "file": "shane.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "shane.mp3",
@@ -15,6 +22,18 @@
       "name": "Dukatz",
       "discordUserId": "856929685802844191",
       "manageKey": "dukatz-7q4x2n",
+      "joinSounds": [
+        {
+          "file": "dukatz.mp3",
+          "active": false
+        },
+        {
+          "file": "dukatz-1774497480549.mp3",
+          "active": true,
+          "originalName": "ScreenRecording_03-25-2026 20-58-09_1.mp4"
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "dukatz.mp3",
@@ -31,6 +50,13 @@
       "name": "Johann",
       "discordUserId": "997197693862551613",
       "manageKey": "johann-5v1p3r",
+      "joinSounds": [
+        {
+          "file": "johann-new.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "johann-new.mp3",
@@ -42,6 +68,13 @@
       "name": "Gavin",
       "discordUserId": "1040866892207902790",
       "manageKey": "gavin-8m6t4c",
+      "joinSounds": [
+        {
+          "file": "eli.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "eli.mp3",
@@ -53,6 +86,13 @@
       "name": "Eli",
       "discordUserId": "1115139364113104897",
       "manageKey": "eli-4n7w2q",
+      "joinSounds": [
+        {
+          "file": "eli-new.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "eli-new.mp3",
@@ -64,6 +104,13 @@
       "name": "Client 983785538819592202",
       "discordUserId": "983785538819592202",
       "manageKey": "client983-9x2k5b",
+      "joinSounds": [
+        {
+          "file": "983785538819592202.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "983785538819592202.mp3",
@@ -75,6 +122,13 @@
       "name": "Client 1330616176270643211",
       "discordUserId": "1330616176270643211",
       "manageKey": "client133-6r4m1d",
+      "joinSounds": [
+        {
+          "file": "1330616176270643211.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "1330616176270643211.mp3",
@@ -86,6 +140,13 @@
       "name": "Nathan",
       "discordUserId": "987589273266057277",
       "manageKey": "nathan-3h8z6p",
+      "joinSounds": [
+        {
+          "file": "987589273266057277.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "987589273266057277.mp3",
@@ -97,12 +158,26 @@
       "name": "Donald",
       "discordUserId": "1188871330578300991",
       "manageKey": "donald-1c7v9t",
+      "joinSounds": [
+        {
+          "file": "1188871330578300991.mp3",
+          "active": true
+        }
+      ],
+      "leaveSounds": [],
       "sounds": [
         {
           "file": "1188871330578300991.mp3",
           "active": true
         }
       ]
+    },
+    {
+      "name": "Pillyson",
+      "discordUserId": "1253349515927486608",
+      "manageKey": "pillyson-ec33f039",
+      "joinSounds": [],
+      "leaveSounds": []
     }
   ]
 }

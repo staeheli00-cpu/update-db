@@ -8,4 +8,5 @@ uploads/
 node_modules/
 links.txt
 public-links.txt
+start-cloudflared.ps1
 Thumbs.db

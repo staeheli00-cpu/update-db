@@ -1,5 +1,24 @@
 {
   "default": "default.mp3",
+  "defaultSounds": [
+    {
+      "file": "default.mp3",
+      "active": true
+    }
+  ],
+  "defaultJoinSounds": [
+    {
+      "file": "default.mp3",
+      "active": true
+    }
+  ],
+  "defaultLeaveSounds": [
+    {
+      "file": "default-leave-1777002605671.mp3",
+      "active": true,
+      "originalName": "ScreenRecording_04-23-2026 20-42-17_1.mov"
+    }
+  ],
   "users": {
     "845748393351708682": "shane.mp3",
     "856929685802844191": "dukatz.mp3",
@@ -10,5 +29,8 @@
     "1330616176270643211": "1330616176270643211.mp3",
     "987589273266057277": "987589273266057277.mp3",
     "1188871330578300991": "1188871330578300991.mp3"
+  },
+  "settings": {
+    "expandedSoundLibraryEnabled": false
   }
 }
